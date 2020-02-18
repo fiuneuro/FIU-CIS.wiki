@@ -1,0 +1,1 @@
+Sequences that are installed on the MRI scanner. These sequences have many parameters that can be set to make customized **protocols**.
