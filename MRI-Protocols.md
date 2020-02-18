@@ -1,1 +1,1 @@
-Non-stock MRI protocols.
+Available configured MRI protocols, which can be adjusted on a per-study basis.
