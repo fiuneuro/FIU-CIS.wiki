@@ -11,5 +11,6 @@ Here we document the resources available at the Florida International University
 
 ## Related resources
 
-* The [program-wiki](https://github.com/FIU-Neuro/program-wiki/wiki) repository
-    * We use this repository's wiki to document cognitive neuroscience-related tools and instructions.
+- [FIU-Neuro.github.io](https://FIU-Neuro.github.io): A centralized site documenting unofficial FIU-Neuro projects like this wiki.
+- The [program-wiki](https://github.com/FIU-Neuro/program-wiki/wiki) repository
+    - We use this repository's wiki to document cognitive neuroscience-related tools and instructions.
