@@ -8,6 +8,7 @@ Here we document the resources available at the Florida International University
 | [Technology](Technology)       | Technology available at the CIS           |
 | [MRI-Sequences](MRI-Sequences) | Raw sequences to configure into protocols |
 | [MRI-Protocols](MRI-Protocols) | Configured protocols                      |
+| [CIS Protocols](CIS-Protocols) | Instructions for working in the CIS       |
 
 ## Related resources
 
