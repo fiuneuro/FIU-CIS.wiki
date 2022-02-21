@@ -14,7 +14,9 @@
 - PPG
     - None (finger clamp already purchased and available for use)
 
-## ECG
+## Modality-specific instructions
+
+### ECG
 
 1. Clean skin with alcohol or BIOPAC ELPREP skin prep gel where electrodes are to be placed.
 1. Apply a drop of electrode gel (GEL100) to the sponge portion of electrodes (EL508) before attaching.
@@ -23,7 +25,7 @@
 1. Use MR-compatible tape to better attach electrodes. The tape should not touch the centers of the electrodes.
 1. Once electrodes are placed on the skin, an impedance check should be made to determine the resistance between all the applied electrodes. Impedance checking, with BIOPAC’s ELCHECK, should be performed between Vin+ and GND, Vin- and GND and Vin+ to Vin-. For best electrode-based measurement performance, impedance levels should be 5 K ohms or less.
 
-## EDA
+### EDA
 
 0. **PARTICIPANT SHOULD NOT WASH HANDS BEFORE ELECTRODES ARE APPLIED.**
 1. Clean skin with water only— do not use alcohol, soap, or skin prep gel.
@@ -32,14 +34,14 @@
 1. Place electrodes on either side of the palm on the participant’s non-dominant hand, at least 5 minutes in advance of recording.
 1. Use MR-compatible tape to further attach electrodes. The tape should not touch the centers of the electrodes.
 
-## Respiration
+### Respiration
 
 NOTE: Respiration is done in the scan room. No advance preparation necessary.
 
 1. Belt should sit around participant’s middle, either just below the chest (below bust line on female participants) or around the stomach, depending on which moves more when they breathe.
 1. Belt should be tight, but with enough slack that participant can fit two or three fingers comfortably between band and stomach/chest.
 
-## PPG
+### PPG
 
 NOTE: PPG is done in the scan room. No advance preparation necessary.
 
