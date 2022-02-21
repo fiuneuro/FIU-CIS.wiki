@@ -14,4 +14,4 @@ Here we document the resources available at the Florida International University
 
 - [fiuneuro.github.io](https://fiuneuro.github.io): A centralized site documenting unofficial fiuneuro projects like this wiki.
 - The [program-wiki](https://github.com/fiuneuro/program-wiki/wiki) repository
-    - We use this repository's wiki to document cognitive neuroscience-related tools and instructions.
+    - We use this repository's wiki to document cognitive neuroscience-related tools and instructions. The general idea is that this documents the research workflow once data have been moved to the FIU HPC, while this wiki documents the data acquisition steps.
