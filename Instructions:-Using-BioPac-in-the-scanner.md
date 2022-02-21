@@ -11,6 +11,8 @@
     - [Single-sided MR-compatible tape (TAPE1)](https://www.biopac.com/product/adhesive-tapes/)
 - Respiration
     - None (belt already purchased and available for use)
+- PPG
+    - None (finger clamp already purchased and available for use)
 
 ## ECG
 
@@ -36,6 +38,10 @@ NOTE: Respiration is done in the scan room. No advance preparation necessary.
 
 1. Belt should sit around participant’s middle, either just below the chest (below bust line on female participants) or around the stomach, depending on which moves more when they breathe.
 1. Belt should be tight, but with enough slack that participant can fit two or three fingers comfortably between band and stomach/chest.
+
+## PPG
+
+NOTE: PPG is done in the scan room. No advance preparation necessary.
 
 ## Recording with AcqKnowledge
 
