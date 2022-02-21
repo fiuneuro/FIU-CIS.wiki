@@ -4,6 +4,7 @@ Technology available at the CIS.
     - Siemens software version VE11C
     - 32-channel head coil
 - BioPac
+    - PPG
     - ECG
     - EDA
     - Respiration belt
